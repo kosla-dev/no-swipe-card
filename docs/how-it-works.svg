@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 300" font-family="Segoe UI, Roboto, sans-serif">
+  <rect width="760" height="300" rx="16" fill="#1c1c1c"/>
+  <text x="380" y="34" fill="#e1e1e1" font-size="18" font-weight="600" text-anchor="middle">No Swipe Card</text>
+
+  <!-- Left: full view -->
+  <rect x="30" y="60" width="330" height="200" rx="12" fill="#262626" stroke="#3a3a3a"/>
+  <text x="195" y="86" fill="#9b9b9b" font-size="13" text-anchor="middle">Map at full view</text>
+  <circle cx="195" cy="160" r="18" fill="none" stroke="#29b6f6" stroke-width="3"/>
+  <circle cx="125" cy="130" r="10" fill="none" stroke="#ab47bc" stroke-width="2"/>
+  <circle cx="265" cy="130" r="10" fill="none" stroke="#66bb6a" stroke-width="2"/>
+  <circle cx="150" cy="210" r="10" fill="none" stroke="#ffa726" stroke-width="2"/>
+  <circle cx="245" cy="210" r="10" fill="none" stroke="#ec407a" stroke-width="2"/>
+  <path d="M195 160 L125 130 M195 160 L265 130 M195 160 L150 210 M195 160 L245 210" stroke="#555" stroke-width="1.5"/>
+  <path d="M90 240 H300" stroke="#e1e1e1" stroke-width="2.5" marker-end="url(#a)"/>
+  <text x="195" y="232" fill="#e1e1e1" font-size="12.5" text-anchor="middle">swipe → next dashboard view</text>
+
+  <!-- Right: zoomed -->
+  <rect x="400" y="60" width="330" height="200" rx="12" fill="#262626" stroke="#29b6f6" stroke-width="2"/>
+  <text x="565" y="86" fill="#9b9b9b" font-size="13" text-anchor="middle">Zoomed in</text>
+  <circle cx="565" cy="160" r="40" fill="none" stroke="#29b6f6" stroke-width="5"/>
+  <circle cx="440" cy="110" r="22" fill="none" stroke="#ab47bc" stroke-width="3"/>
+  <path d="M565 160 L440 110" stroke="#555" stroke-width="2.5"/>
+  <path d="M470 240 H670" stroke="#29b6f6" stroke-width="2.5" marker-end="url(#b)"/>
+  <text x="565" y="232" fill="#29b6f6" font-size="12.5" text-anchor="middle">swipe → pans the map</text>
+
+  <defs>
+    <marker id="a" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#e1e1e1"/></marker>
+    <marker id="b" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#29b6f6"/></marker>
+  </defs>
+</svg>
