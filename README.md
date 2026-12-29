@@ -2,22 +2,24 @@
 
 A wrapper card for [hass-swipe-navigation](https://github.com/zanna-37/hass-swipe-navigation) users. Dragging or pinching inside the wrapped card does not switch dashboard views. This is useful for maps, graphs and other cards you drag around.
 
-![How No Swipe Card works](docs/how-it-works.svg)
+![No Swipe Card around a Zigbee map: at full view a sideways swipe changes the dashboard view, zoomed in it pans the map](docs/screenshot.png)
+
+*No Swipe Card wrapped around [Zigbee Mesh Card](https://github.com/kosla-dev/zigbee-mesh-card), with demo data.*
 
 <!-- ha-marketplace:exclude-start -->
 ## Installation
 
 ### Marketplace (Home Assistant 2026.11 and later)
 
-[![Open your Home Assistant instance and open this repository in the Marketplace.](https://my.home-assistant.io/badges/marketplace_repository.svg)](https://my.home-assistant.io/redirect/marketplace_repository/?owner=kosla-dev&repository=no-swipe-card&category=plugin)
+1. Open **Settings → Marketplace** and search for **No Swipe Card**.
+2. Select **Install**, then reload the browser.
 
-1. Click the badge above, or open **Settings → Marketplace → Add from link** and enter `kosla-dev/no-swipe-card`.
-2. Open **No Swipe Card** and select **Install**, then reload the browser.
+[![Open your Home Assistant instance and open this repository in the Marketplace.](https://my.home-assistant.io/badges/marketplace_repository.svg)](https://my.home-assistant.io/redirect/marketplace_repository/?owner=kosla-dev&repository=no-swipe-card&category=plugin)
 
 ### HACS (Home Assistant 2026.10 and older)
 
-1. HACS → ⋮ → **Custom repositories** → add `https://github.com/kosla-dev/no-swipe-card` with the type **Dashboard**.
-2. Install **No Swipe Card** and reload the browser.
+1. Open HACS and search for **No Swipe Card**.
+2. Select **Download**, then reload the browser.
 
 ### Manual
 
